@@ -1,7 +1,11 @@
 # CRM SSIS Components for Dynamics 365
 
 **This are a basic Connection Manager and Source Adapter. **
-**Destination Adapter is still pending task. SQL Server 2016 & 2017 problems with Connection Manager not be recognized on Pipeline Validation. Any help appreciated.**
+**Destination Adapter is still pending task. 
+
+SQL Server 2016 
+SQL Server 2014
+SQL Server 2012
 
 ## Install Requirements
 
@@ -33,9 +37,9 @@ gacutil.exe -iF "YOURPATH\CRMSSIS.CRMConnectionManager.dll"
 
 ## Use SQL Server Directory version
 
-140 for SQL Server 2017 --> Still not working. NEED HELP!
+ 
 
-130 for SQL Server 2016 --> Still not working. NEED HELP!
+130 for SQL Server 2016  
 
 120 for SQL Server 2014
 
@@ -60,3 +64,14 @@ gacutil.exe -iF "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\CRMSSIS.CRMSourceAdapter.
 copy "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\ **140** \DTS\PipelineComponents" /y
 
 copy "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\ **140** \DTS\PipelineComponents" /y
+
+gacutil.exe -u CRMSSIS.CRMDestinationAdapter
+
+gacutil.exe -iF "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\CRMSSIS.CRMDestinationAdapter.dll"
+copy "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+copy "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+
+On SSIS Proyect
+
+Debugging Properties Run64bitRuntime =False
+
