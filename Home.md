@@ -19,6 +19,8 @@ gacutil.exe -iF "YOURPATH\CRMSSIS.CRMConnectionManager.dll"
 
 * CRMSSIS.CRMConnectionManager.dll
 * CRMSSIS.CRMSourceAdapter.dll
+* CRMSSIS.CRMDestinationAdapter.dll
+* CRMSSIS.CRMCommon.dll
 * Microsoft.Xrm.Sdk.dll
 * Microsoft.Crm.Sdk.Proxy.dll
 * Microsoft.Xrm.Tooling.Connector.dll
