@@ -4,7 +4,7 @@
 
 Need SQL Server Client SDK Installed. You can found it on SQL Server installation DVD or ISO.
 
-Add SDK Server SDK libraries referenced on the project, Verify added references propertities to be: 
+Add SDK SQL Server SDK libraries referenced on the project, Verify added references properties to be: 
 
 `Copy Local = false`
 
