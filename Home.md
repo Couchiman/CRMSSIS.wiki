@@ -72,5 +72,5 @@ copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Micros
 
 ## On SSIS Proyect
 
-Debugging Properties Run64bitRuntime =False
+`Debugging Properties Run64bitRuntime =False`
 
