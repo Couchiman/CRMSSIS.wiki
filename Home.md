@@ -47,29 +47,32 @@ gacutil.exe -iF "YOURPATH\CRMSSIS.CRMConnectionManager.dll"
 
 
 
-## Fast deploy example:
+## Fast deploy example for SQL Server 2016:
+
 
 gacutil.exe -u CRMSSIS.CRMConnectionManager
-gacutil.exe -iF "C:\CRMSSIS\CRMConnectionManager\bin\Debug\CRMSSIS.CRMConnectionManager.dll"
-
-copy "C:\CRMSSIS\CRMConnectionManager\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\ **140** \DTS\Connections" /y
-
-copy "C:\CRMSSIS\CRMConnectionManager\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\ **140** \DTS\Connections" /y
+gacutil.exe -iF "C:\CRMSSISRepo\CRMConnectionManager\bin\Debug\CRMSSIS.CRMConnectionManager.dll"
+ 
+copy "C:\CRMSSISRepo\CRMConnectionManager\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\Connections" /y
+copy "C:\CRMSSISRepo\CRMConnectionManager\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\Connections" /y
 
 
 gacutil.exe -u CRMSSIS.CRMSourceAdapter
-
-gacutil.exe -iF "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\CRMSSIS.CRMSourceAdapter.dll"
-
-copy "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\ **140** \DTS\PipelineComponents" /y
-
-copy "C:\CRMSSIS\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\ **140** \DTS\PipelineComponents" /y
+gacutil.exe -iF "C:\CRMSSISRepo\CRMSourceAdapter\bin\Debug\CRMSSIS.CRMSourceAdapter.dll"
+copy "C:\CRMSSISRepo\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+copy "C:\CRMSSISRepo\CRMSourceAdapter\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\PipelineComponents" /y
 
 gacutil.exe -u CRMSSIS.CRMDestinationAdapter
-
 gacutil.exe -iF "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\CRMSSIS.CRMDestinationAdapter.dll"
 copy "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\PipelineComponents" /y
 copy "C:\CRMSSISRepo\CRMDestinationAdapter\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+
+gacutil.exe -u CRMSSIS.CRMCommon
+gacutil.exe -iF "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\CRMSSIS.CRMCommon.dll"
+copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\PipelineComponents" /y
+copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\Connections" /y
+copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\Connections" /y
 
 On SSIS Proyect
 
