@@ -1,12 +1,5 @@
 # CRM SSIS Components for Dynamics 365
 
-**This are a basic Connection Manager and Source Adapter. **
-**Destination Adapter is still pending task. 
-
-SQL Server 2016 
-SQL Server 2014
-SQL Server 2012
-
 ## Install Requirements
 
 Need SQL Server Client SDK Installed. You can found it on SQL Server installation DVD or ISO.
