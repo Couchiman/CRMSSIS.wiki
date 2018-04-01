@@ -7,6 +7,7 @@ Need SQL Server Client SDK Installed. You can found it on SQL Server installatio
 Add SDK Server SDK libraries referenced on the project, Verify added references propertities to be: 
 
 **Copy Local = false **
+
 **Embed Interop Types= false**
 
 
