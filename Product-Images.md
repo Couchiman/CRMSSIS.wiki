@@ -7,9 +7,11 @@
 ## CRM Destination Adapter
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMDestinationAdapter.png)
 
-## CRM Mapping Window. Colorized output with column type detection. Choose which data map 
+## CRM Mapping Window. 
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/MappingWindow.png)
+
+Colorized output with column type detection. Choose which data map & lookup mapping with entity relationship.
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/MappingWindowColorized.png)
 
