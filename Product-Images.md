@@ -11,7 +11,7 @@
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/MappingWindow.png)
 
-Colorized output with column type detection. Choose which data map & lookup mapping with entity relationship.
+Colorized output with column type detection. Choose which data map & lookup mapping with entity relationship. Set default values while mapping
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/MappingWindowColorized.png)
 
