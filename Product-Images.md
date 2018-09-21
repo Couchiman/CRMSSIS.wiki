@@ -1,6 +1,3 @@
-
-# Images
-
 ## CRM Connection Component
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/ConnectionWindow.png)
 
