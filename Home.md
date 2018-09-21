@@ -2,7 +2,7 @@
 
 ## Install Requirements
 
-Need SQL Server Client SDK Installed. You can found it on SQL Server installation DVD or ISO.
+Need SQL Server Client SDK Installed. You can found it on SQL Server installation DVD or ISO or install it directly on SQL Server.
 
 Add SDK SQL Server SDK libraries referenced on the project, Verify added references properties to be: 
 
@@ -70,3 +70,22 @@ copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Micros
 copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files (x86)\Microsoft SQL Server\130\DTS\Connections" /y
 copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Microsoft SQL Server\130\DTS\Connections" /y
 
+# Images
+
+## CRM Connection Component
+![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/ConnectionWindow.png)
+
+## CRM Destination Adapter
+![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMDestinationAdapter.png)
+
+## CRM Mapping Window
+
+![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/MappingWindow.png)
+
+## CRM Source Adapter
+
+![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMSourceAdapter.png)
+
+## Flat File to CRM Dynamics Destination Deployment
+
+![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMDestionationDeployment(easy).png)
