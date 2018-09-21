@@ -86,6 +86,6 @@ copy "C:\CRMSSISRepo\CRMSSIS.CRMCommon\bin\Debug\*.dll" "C:\Program Files\Micros
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMSourceAdapter.png)
 
-## Flat File to CRM Dynamics Destination Deployment
+## Flat File to CRM Destination Deployment. Includes successful outputs and error outputs
 
 ![](https://github.com/Couchiman/CRMSSIS/blob/master/ProductImages/CRMDestionationDeployment(easy).png)
